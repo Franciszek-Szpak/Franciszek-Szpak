@@ -1,4 +1,4 @@
-[![LYMAD — strony Stradale i DUNIN](./lymad.jpg)](https://lymad.com/realizacje)
+[![LYMAD — realizacje Stradale, DUNIN, Airspaw, Browar Staropolski, RIKSLY, Rising Sun Classics i Rekin Konin](./portfolio.svg)](https://lymad.com/realizacje)
 
 ### Franciszek Szpak
 
